@@ -1,6 +1,6 @@
 cask "convert" do
-  version "0.4.0"
-  sha256 "a6ca8b45fa5411e8234fc91422f47004adb172e5fbbbefce47a48d2d92125811"
+  version "0.5.0"
+  sha256 "a2150373ec14cf722ababb714cdd6eacd028144f3b852f2619391a70407027be"
 
   url "https://github.com/newtonstudios/convert/releases/download/v#{version}/Convert.zip"
   name "Convert"
